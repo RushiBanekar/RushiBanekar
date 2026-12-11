@@ -1,13 +1,6 @@
 <img src="banner.svg" alt="rushi@kali terminal banner" width="100%">
 
 ```console
-rushi@kali:~$ whoami
-rushi banekar
-B.Tech CSE (IoT and Cybersecurity, incl. Blockchain), VIT Pune
-security tooling: on-device forensics, OSINT, policy for AI agents
-```
-
-```console
 rushi@kali:~$ ls projects/
 TRACE/                on-device OSINT and digital forensics (Flutter, Android)
 legal-metrology/      packaged-goods label compliance (FastAPI, Tesseract)
