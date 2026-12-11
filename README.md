@@ -1,3 +1,5 @@
+<img src="banner.svg" alt="rushi@kali terminal banner" width="100%">
+
 ```console
 rushi@kali:~$ whoami
 rushi banekar
@@ -28,7 +30,7 @@ python  fastapi  flask  dart  flutter  tesseract  git  windows
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake.svg" />
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake-dark.svg?v=green" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake.svg?v=green" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/RushiBanekar/RushiBanekar/output/github-snake.svg?v=green" />
 </picture>
