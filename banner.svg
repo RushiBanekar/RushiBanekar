@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-label="rushi@kali terminal banner">
+  <rect width="1600" height="300" fill="#0d1117"/>
+  <rect x="0" y="0" width="1600" height="4" fill="#39d353"/>
+  <rect x="0" y="296" width="1600" height="4" fill="#1f6f3f"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="64" y="96" font-size="40" fill="#39d353">rushi@kali:~$ whoami</text>
+    <rect x="556" y="66" width="20" height="38" fill="#39d353"/>
+    <text x="64" y="158" font-size="34" fill="#e6edf3">rushi banekar</text>
+    <text x="64" y="214" font-size="33" fill="#7ee787">B.Tech CSE (IoT and Cybersecurity, incl. Blockchain), VIT Pune</text>
+    <text x="64" y="270" font-size="33" fill="#56d364">security tooling: on-device forensics, OSINT, policy for AI agents</text>
+  </g>
+</svg>
